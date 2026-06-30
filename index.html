@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bategeka Daniel –  Developer. Building elegant digital experiences with modern web technologies." />
+  <title>BATEGEKA DANIEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">BD</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"   class="nav-link active">Home</a></li>
+        <li><a href="#about"  class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary" style="padding: 8px 24px; border-radius: 99px;" id="navCta">Let's Chat</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="hero_bg.png" alt="" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-right">
+        <div class="hero-badge"><span class="badge-dot"></span> Available for work</div>
+        <h1 class="hero-title">
+          HI, I'M <br><span class="gradient-text">BATEGEKA DANIEL</span>
+        </h1>
+        <div class="hero-typewriter">
+          <span>I build </span>
+          <span class="typewriter" id="typewriter"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Electrical &amp; Electronics Engineer and AI &amp; ML Enthusiast crafting intelligent, high-performance digital experiences that users love.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary" id="viewWorkBtn" style="border-radius: 99px;">Get In Touch</a>
+          <a href="#skills"  class="btn btn-ghost"   id="contactBtn" style="border-radius: 99px;">My Skills</a>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+        <div class="hero-img-wrap-circle">
+          <img src="avatar.png" alt="Bategeka Daniel" />
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" data-aos="fade-up" data-aos-delay="500">
+      <span>Scroll down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section" data-aos="fade-up">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap" data-aos="fade-right" data-aos-delay="100">
+          <div class="about-img-glow"></div>
+          <div class="about-img-circle">
+            <img src="avatar.png" alt="Bategeka Daniel" class="about-img" />
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left" data-aos-delay="200">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">Engineer bridging hardware and artificial intelligence</h2>
+          <p class="about-text">
+            I'm an Electrical and Electronics Engineer based in Kampala, Uganda, transitioning into Artificial Intelligence and Machine Learning. I specialize in combining my engineering background with modern software techniques to build intelligent and innovative applications.
+          </p>
+          <p class="about-text">
+            When I'm not studying or coding, you'll find me hanging out with friends, listening to music,
+            and watching movies.
+          </p>
+          <div class="about-details">
+            <div class="detail-item"><span class="detail-label">Name</span><span>Bategeka Daniel</span></div>
+            <div class="detail-item"><span class="detail-label">Location</span><span>kampala, Uganda</span></div>
+            <div class="detail-item"><span class="detail-label">Email</span><span>bategekadaniel@gmail.com</span></div>
+            <div class="detail-item"><span class="detail-label">Availability</span><span class="available">Open to Opportunities</span></div>
+          </div>
+          <div class="about-actions">
+            <a href="BATEGEKA DANIEL CV.pdf" class="btn btn-primary" id="downloadCvBtn" download="BATEGEKA DANIEL CV.pdf">Download CV</a>
+            <div class="social-icons">
+              <a href="https://github.com/DanielBats1" class="social-icon" id="githubLink" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/daniel-bategeka-64014b251/" class="social-icon" id="linkedinLink" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="https://x.com/DanielBats_" class="social-icon" id="twitterLink" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="education section" data-aos="fade-up">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">My Journey</span>
+        <h2 class="section-title">Education Background</h2>
+        <p class="section-desc">My academic qualifications and institutional background.</p>
+      </div>
+      <div class="education-timeline">
+        <div class="timeline-item" data-delay="0">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Bsc. Artificial Intelligence and Machine learning</h3>
+            <span class="timeline-date">March 2025 - current</span>
+            <p>Isbat University, Lugogo bypass</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-delay="80">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Diploma in electrical and Electronics Engineering</h3>
+            <span class="timeline-date">Dec 2021 - Mar 2024</span>
+            <p>Busitema University, Busia</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-delay="160">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>UACE</h3>
+            <span class="timeline-date">Feb 2019 - Apr 2021</span>
+            <p>Mityana secondary school, Mityana</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-delay="240">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>UCE</h3>
+            <span class="timeline-date">Jan 2017 - Nov 2018</span>
+            <p>Mityana secondary school, Mityana</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills section" data-aos="fade-up">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">My Toolkit</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <p class="section-desc">A curated set of tools and technologies I use to build modern web applications.</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-delay="0">
+          <div class="skill-icon-wrap" style="--c:#f7df1e">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+          </div>
+          <h3>Java Script</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="40" style="--c:#f7df1e"></div></div>
+          <span class="skill-pct">40%</span>
+        </div>
+
+        <div class="skill-card" data-delay="80">
+          <div class="skill-icon-wrap" style="--c:#61dafb">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.236-2.236 2.236 2.236 0 0 1 2.235 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38a2.167 2.167 0 0 0-1.096-.278zm-.005 1.09c.278 0 .5.058.705.172 1.01.583 1.421 2.7.816 5.497-.16-.063-.325-.122-.49-.18a20.081 20.081 0 0 0-1.063-.307c-.276-1.07-.622-2.087-1.02-3.012.69-.875 1.384-1.604 2.052-2.17zm-9.564 0c.67.565 1.364 1.294 2.052 2.167-.397.925-.743 1.943-1.02 3.011a19.84 19.84 0 0 0-1.55.488c-.163.058-.327.117-.49.18-.607-2.795-.2-4.914.81-5.497.207-.119.43-.35.198-.35zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87a25.64 25.64 0 0 1-4.412.005 26.64 26.64 0 0 1-1.183-1.86c-.372-.64-.71-1.29-1.018-1.946a25.17 25.17 0 0 1 1.013-1.954c.38-.66.773-1.286 1.18-1.868A25.245 25.245 0 0 1 12 8.1zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.ins-.2.57-.39.865-.52zm7.27 0c.294.13.588.26.864.54.13.367-.025 1.02-.676 1.947a25.124 25.124 0 0 0-.636-1.174 17.555 17.555 0 0 0-.704-1.16zm4.34 1.895c.3.865.54 1.76.71 2.667-.41.148-.84.283-1.286.406-.193-.58-.41-1.16-.654-1.735.246-.565.49-1.122.73-1.663l.5.325zm-15.34 0c.24.54.484 1.096.73 1.663-.245.574-.46 1.154-.653 1.735-.447-.123-.876-.258-1.286-.406.17-.906.41-1.8.71-2.667l.5-.325zM12 13.986c.5 0 .998-.016 1.49-.046.24.445.458.893.648 1.34-.27.26-.548.51-.837.747-.49.4-1.01.78-1.556 1.12-.546-.34-1.067-.72-1.556-1.12-.29-.237-.567-.487-.837-.747.19-.447.408-.895.648-1.34.492.03.99.046 1.49.046zm5.278.637c.3.577.56 1.155.77 1.72-.318.12-.65.23-.996.33-.192-.577-.41-1.15-.66-1.72.3-.1.6-.2.887-.33zm-10.557 0c.287.13.587.23.886.33-.25.57-.468 1.143-.66 1.72-.345-.1-.677-.21-.996-.33.21-.565.47-1.143.77-1.72zm9.56 3.212c.38.76.7 1.52.95 2.248-.59.285-1.22.54-1.882.753-.22-.665-.48-1.34-.78-2.01.58-.306 1.155-.65 1.712-1.032-.001.014-.1.027 0 .04zm-8.562 0c.557.382 1.13.726 1.713 1.033-.3.67-.56 1.345-.78 2.01-.662-.213-1.293-.468-1.882-.753.25-.728.57-1.488.95-2.25zm4.28 2.614c.436.73.85 1.39 1.207 1.97-.4.144-.813.27-1.24.376a18.4 18.4 0 0 1-1.238-.376c.357-.58.77-1.24 1.207-1.97h.064z"/></svg>
+          </div>
+          <h3>Basic computer skills</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="88" style="--c:#61dafb"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+
+        <div class="skill-card" data-delay="160">
+          <div class="skill-icon-wrap" style="--c:#3178c6">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg>
+          </div>
+          <h3>ICT skills / Leadership</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="80" style="--c:#3178c6"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <div class="skill-card" data-delay="240">
+          <div class="skill-icon-wrap" style="--c:#339933">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.998 24c-.321 0-.641-.084-.922-.247l-2.936-1.737c-.438-.245-.224-.332-.08-.383.585-.203.703-.25 1.328-.604.065-.037.151-.023.218.017l2.256 1.339c.082.045.198.045.274 0l8.795-5.076c.082-.047.134-.141.134-.238V6.921c0-.099-.052-.19-.137-.24l-8.791-5.072c-.081-.047-.189-.047-.271 0L3.075 6.68c-.087.05-.139.142-.139.241v10.15c0 .097.052.189.137.236l2.408 1.392c1.307.654 2.107-.116 2.107-.891V7.787c0-.142.114-.253.256-.253h1.115c.139 0 .255.111.255.253v10.021c0 1.745-.95 2.745-2.604 2.745-.508 0-.909 0-2.026-.551L2.28 18.675a1.85 1.85 0 0 1-.92-1.604V6.921c0-.661.354-1.278.92-1.607l8.795-5.079a1.864 1.864 0 0 1 1.845 0l8.795 5.079c.566.329.92.946.92 1.607v10.15c0 .66-.354 1.278-.92 1.604l-8.795 5.076c-.281.161-.6.246-.922.246z"/></svg>
+          </div>
+          <h3>C programming</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="84" style="--c:#339933"></div></div>
+          <span class="skill-pct">84%</span>
+        </div>
+
+        <div class="skill-card" data-delay="320">
+          <div class="skill-icon-wrap" style="--c:#4db33d">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.988-.53-.988-.253.268-.41.504-.41.504-1.64 2.098-2.14 4.813-2.14 6.413 0 .84.065 1.637.188 2.396a5.35 5.35 0 0 1-1.38-3.565c0-1.45.485-2.764 1.235-3.797a8.217 8.217 0 0 0 .485-.73c.268-.47.38-.816.38-.816s-.655 2.226-.35 4.282c.2 1.3.648 2.5 1.294 3.507-.07-.14-.134-.28-.2-.42a6.16 6.16 0 0 1-.374-1.44 6.195 6.195 0 0 1 2.54 4.66 6.144 6.144 0 0 1-6.18 6.1 6.14 6.14 0 0 1-5.926-4.515C1.17 14.22 1.1 13.69 1.1 13.14c0-3.395 2.758-6.152 6.152-6.152.498 0 .984.063 1.45.18C9.47 5.42 11.044 4 13.012 4c1.08 0 2.063.397 2.827 1.05a6.18 6.18 0 0 1 1.354 8.505zm.006 3.56c0 3.395-2.757 6.152-6.152 6.152-3.394 0-6.15-2.757-6.15-6.152 0-.54.07-1.065.2-1.567a7.25 7.25 0 0 0 5.95 3.097 7.29 7.29 0 0 0 5.95-3.097c.13.5.202 1.027.202 1.567z"/></svg>
+          </div>
+          <h3>Digital Marketing</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="75" style="--c:#4db33d"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+
+        <div class="skill-card" data-delay="400">
+          <div class="skill-icon-wrap" style="--c:#a855f7">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z"/></svg>
+          </div>
+          <h3>Java programming</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="50" style="--c:#a855f7"></div></div>
+          <span class="skill-pct">50%</span>
+        </div>
+
+        <div class="skill-card" data-delay="480">
+          <div class="skill-icon-wrap" style="--c:#ff6b35">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+          </div>
+          <h3>Web scripting &amp; CSS</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="95" style="--c:#ff6b35"></div></div>
+          <span class="skill-pct">95%</span>
+        </div>
+
+        <div class="skill-card" data-delay="560">
+          <div class="skill-icon-wrap" style="--c:#f05032">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+          </div>
+          <h3>Git Hub</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="87" style="--c:#f05032"></div></div>
+          <span class="skill-pct">87%</span>
+        </div>
+
+        <div class="skill-card" data-delay="640">
+          <div class="skill-icon-wrap" style="--c:#336791">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 4.24 2 7v10c0 2.76 4.48 5 10 5s10-2.24 10-5V7c0-2.76-4.48-5-10-5zm0 2c3.87 0 8 1.44 8 3s-4.13 3-8 3-8-1.44-8-3 4.13-3 8-3zm8 13c0 .88-2.67 2.22-6.5 2.75l-.5.06-.5-.06C8.67 19.22 6 17.88 6 17v-2.28c1.64.8 3.86 1.28 6 1.28s4.36-.48 6-1.28V17zm0-4.28c-1.64.8-3.86 1.28-6 1.28s-4.36-.48-6-1.28v-2c1.64.8 3.86 1.28 6 1.28s4.36-.48 6-1.28v2z"/></svg>
+          </div>
+          <h3>Database / SQL</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="70" style="--c:#336791"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+
+        <div class="skill-card" data-delay="720">
+          <div class="skill-icon-wrap" style="--c:#0ea5e9">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L11 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+          </div>
+          <h3>Data Communication &amp; Networking</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="50" style="--c:#0ea5e9"></div></div>
+          <span class="skill-pct">50%</span>
+        </div>
+
+        <div class="skill-card" data-delay="800">
+          <div class="skill-icon-wrap" style="--c:#ec4899">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.13 19.53 10.51 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm-1-9h2v2h-2V9zm0 4h2v2h-2v-2z"/></svg>
+          </div>
+          <h3>Machine Learning</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="39" style="--c:#ec4899"></div></div>
+          <span class="skill-pct">39%</span>
+        </div>
+
+        <div class="skill-card" data-delay="880">
+          <div class="skill-icon-wrap" style="--c:#3776ab">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.998 0C5.372 0 5.63 3.013 5.63 3.013l.01 3.12h6.398v.91h-8.99s-3.048-.052-3.048 5.634c0 5.687 2.656 5.53 2.656 5.53h1.583v-2.222s-.036-2.656 2.62-2.656h6.388s2.62.072 2.62-2.585V5.53s.207-5.53-5.87-5.53zm5.79 6.388v2.222s.036 2.656-2.62 2.656H8.78s-2.62-.072-2.62 2.585v4.204s-.207 5.53 5.87 5.53c6.626 0 6.368-3.013 6.368-3.013l-.01-3.12h-6.398v-.91h8.99s3.048.052 3.048-5.634c0-5.687-2.656-5.53-2.656-5.53h-1.583z"/></svg>
+          </div>
+          <h3>Python Programming / AI Labs</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="40" style="--c:#3776ab"></div></div>
+          <span class="skill-pct">40%</span>
+        </div>
+
+        <div class="skill-card" data-delay="960">
+          <div class="skill-icon-wrap" style="--c:#06b6d4">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+          </div>
+          <h3>Business Communication</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="80" style="--c:#06b6d4"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <div class="skill-card" data-delay="1040">
+          <div class="skill-icon-wrap" style="--c:#0052cc">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-4h2v4zm4-4h-2V7h2v6zm4-2h-2V9h2v2z"/></svg>
+          </div>
+          <h3>Jira Project Management Software</h3>
+          <div class="skill-bar"><div class="skill-fill" data-pct="50" style="--c:#0052cc"></div></div>
+          <span class="skill-pct">50%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section" data-aos="fade-up">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-desc">Have a project in mind? Drop me a message and I'll get back to you within 24 hours.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Kampala, Uganda</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📧</div>
+            <div>
+              <strong>Email</strong>
+              <span>bategekadaniel@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <span>+256 708107434</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">⏰</div>
+            <div>
+              <strong>Working Hours</strong>
+              <span>Mon–Fri, 9am – 6pm EST</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Bategeka Daniel" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" placeholder="bategekadaniel@gmail.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text" id="contactSubject" name="subject" placeholder="Job Application" />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="contactSubmitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent successfully! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="nav-logo">BD</a>
+        <p>Building beautiful digital experiences, one pixel at a time.</p>
+        <div class="social-icons footer-socials">
+          <a href="https://github.com/DanielBats1" class="social-icon" id="footerGithubLink" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/daniel-bategeka-64014b251/" class="social-icon" id="footerLinkedinLink" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://x.com/DanielBats_" class="social-icon" id="footerTwitterLink" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bategeka Daniel. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      offset: 100,
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
